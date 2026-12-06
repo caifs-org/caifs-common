@@ -82,6 +82,7 @@ way I like to keep the contents of that file within a dedicated password manager
 
 | Software target                                           | Description                                                                                            |
 |:----------------------------------------------------------|:-------------------------------------------------------------------------------------------------------|
+| [act](act/)                                               | Run your GitHub Actions locally                                                                        |
 | [ansible](ansible/)                                       | Configuration automation tool                                                                          |
 | [ansible-language-server](ansible-language-server/)       | Ansible Language server for auto-completion and linting                                                |
 | [awscli](awscli/)                                         | Official AWS CLI                                                                                       |
