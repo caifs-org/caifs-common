@@ -17,3 +17,6 @@ commit_args = ""
 
 [[tool.bumpversion.files]]
 filename = "README.md"
+
+[[tool.bumpversion.files]]
+filename = "VERSION"
