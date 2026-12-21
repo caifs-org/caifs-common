@@ -1,0 +1,21 @@
+# This is an extremely basic config that is read first from ~/.config/git/config.
+# Anything, this enables a user to maintain their own ~/.gitconfig but still keep the features available in here.
+# The idea of this configuration file is to allow configuration snippets to live inside ~/.config/git/ and be
+# automatically included, when the supplied alias `git reload-config` is run.
+# This will help with specific config for applications like delta or glab, that want to inject things
+# like credentials helpers.
+# It follows a similar pattern to other tools in the CAIFS ecosystem, like ssh, bash and zsh.
+# configuration files using ~/.config/git/ should end in `.gitconfig` in order to be processed.
+
+[include]
+    path = ~/.config/git/_index
+
+[alias]
+    reload-config = "!f() { \
+        mkdir -p ~/.config/git; \
+        printf '[include]\\n' > ~/.config/git/_index; \
+        for f in ~/.config/git/*.gitconfig; do \
+            [ -e \"$f\" ] && printf '\\tpath = %s\\n' \"$f\" >> ~/.config/git/_index; \
+        done; \
+        echo 'Reloaded ~/.config/git/_index'; \
+    }; f"

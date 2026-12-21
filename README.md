@@ -107,6 +107,7 @@ way I like to keep the contents of that file within a dedicated password manager
 | [fzf](fzf/)                                               | Fast fuzzy finder utility                                                                              |
 | [git](git/)                                               | Some nice configuration specifically for work                                                          |
 | [gitlab-ci-local](gitlab-ci-local/)                       | Run gitlab CICD tasks locally                                                                          |
+| [git-cliff](https://git-cliff.org/)                       | A highly customizable changelog generator                                                              |
 | [gitu](gitu/)                                             | TUI for git interaction, based on magit                                                                |
 | [glab](glab/)                                             | GitLab CLI tool for interacting with GitLab APIs                                                       |
 | [hadolint](hadolint/)                                     | Dockerfile linter that helps you build best practice Docker image                                      |
