@@ -1,11 +1,6 @@
 # Loads the ~/.config/git/*.gitconfig files of all targets. Git has no wildcard include, so the alias
 # `git reload-config` from the linked ~/.config/git/config writes them to an index file.
 generic() {
-    if ! command -v git >/dev/null 2>&1; then
-        log_warn "git not found. Install git, then run 'git reload-config'."
-        return 0
-    fi
-
     # Without ~/.gitconfig, `git config --global` writes to ~/.config/git/config. That file is a link into the
     # collection, so the command fails or changes the collection.
     if [ -L "$HOME/.config/git/config" ] && [ ! -e "$HOME/.gitconfig" ] && [ ! -L "$HOME/.gitconfig" ]; then
