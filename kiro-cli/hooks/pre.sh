@@ -23,8 +23,6 @@ linux() {
     unzip kirocli.zip
 
     install -m 755 "kirocli/bin/kiro-cli" "${CAIFS_INSTALL_DIR}/bin/"
-    install -m 755 "kirocli/bin/kiro-cli-chat" "${CAIFS_INSTALL_DIR}/bin/"
-    install -m 755 "kirocli/bin/kiro-cli-term" "${CAIFS_INSTALL_DIR}/bin/"
 
     caifs_install
 }
