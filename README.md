@@ -145,6 +145,7 @@ way I like to keep the contents of that file within a dedicated password manager
 | [terraform](terraform/)                                   | Infrastructure as code tool by HashiCorp                                                               |
 | [tinymist](tinymist/)                                     | Language server for typst                                                                              |
 | [tmux](tmux/)                                             | A terminal multiplexer                                                                                 |
+| [tombi](tombi/)                                           | A formatter, linter and language server for TOML files                                                 |
 | [trash-cli](trash-cli/)                                   | Command line interface to the freedesktop.org trashcan.                                                |
 | [trivy](trivy/)                                           | Container image scanning tool                                                                          |
 | [ty](ty/)                                                 | An extremely fast python type checker and language server from Astral                                  |
