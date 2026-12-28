@@ -92,6 +92,7 @@ way I like to keep the contents of that file within a dedicated password manager
 | [bump-my-version](bump-my-version/)                       | CLI for applying semver practices to git repos                                                         |
 | [bun](bun/)                                               | Fast JavaScript runtime and package manager                                                            |
 | [caifs-bootstrap](caifs-bootstrap/)                       | The initial bootstrapping target to install various installers like `uv` and `npm`                     |
+| [codebook](codebook/)                                     | A fast LSP spell checker for code                                                                      |
 | [copier](copier/)                                         | A library and CLI app for rendering project templates.                                                 |
 | [cruft](cruft/)                                           | CookieCutter template manager                                                                          |
 | [d2](d2/)                                                 | Modern diagram scripting language that turns text into diagrams                                        |
@@ -135,6 +136,7 @@ way I like to keep the contents of that file within a dedicated password manager
 | [pycharm](pycharm/)                                       | JetBrains Python IDE                                                                                   |
 | [pyrefly](pyrefly/)                                       | A fast type checker and language server for Python with powerful IDE features                          |
 | [pyright](pyright/)                                       | Microsoft Python language server                                                                       |
+| [rassumfrassum](rassumfrassum/)                           | Connect an LSP client to mulitple LSP servers                                                          |
 | [ripgrep](ripgrep/)                                       | A faster, enhanced version of grep. Often integrated into editors                                      |
 | [ruff](ruff/)                                             | Extremely fast linter for Python                                                                       |
 | [rumdl](rumdl/)                                           | A modern Markdown linter and formatter, built for speed with Rust                                      |

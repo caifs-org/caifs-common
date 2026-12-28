@@ -77,13 +77,18 @@ generate-target-readmes:
     echo "Done generating readmes for all targets"
 
 [doc('Creates the scafolding for a new target')]
+[arg('config', long, value='true', help='Create a config directory')]
 [arg('pre', long, value="true", help='Create a pre.sh hook script')]
 [arg('post', long, value="true", help='Create a post.sh hook script')]
 [arg('rm', long, value="true", help='Create a rm.sh hook script')]
 [script]
-generate-new-target target_name pre="false" post="false" rm="false":
-    mkdir -p {{ target_name }}/config {{ target_name }}/hooks
+generate-new-target target_name config="false" pre="false" post="false" rm="false":
+    if "{{ config }}"; then
+        mkdir -p {{ target_name }}/config
+    fi
     if "{{ pre }}"; then
+        echo "Creating {{ target_name }}/hooks/pre.sh"
+        mkdir -p {{ target_name }}/hooks
         printf "linux() {\n"                                                 > {{ target_name }}/hooks/pre.sh
         printf "    MACHINE_TYPE=\"\$(uname -m)\"\n"                         >> {{ target_name }}/hooks/pre.sh
         printf "    case \$MACHINE_TYPE in\n"                                >> {{ target_name }}/hooks/pre.sh
@@ -120,9 +125,11 @@ generate-new-target target_name pre="false" post="false" rm="false":
         printf "}\n"                                                         >> {{ target_name }}/hooks/pre.sh
     fi
     if "{{ post }}"; then
+        mkdir -p {{ target_name }}/hooks
         touch {{ target_name }}/hooks/post.sh
     fi
     if "{{ rm }}"; then
+        mkdir -p {{ target_name }}/hooks
         touch {{ target_name }}/hooks/rm.sh
     fi
-    printf "# {{ target_name }}\n\n## Notes" > {{ target_name }}/readme.md
+    touch {{ target_name }}/readme.md
