@@ -6,7 +6,8 @@ arch() {
 }
 
 fedora() {
-    rootdo dnf config-manager addrepo --from-repofile https://rpm.releases.hashicorp.com/"$OS_ID"/hashicorp.repo
-    rootdo dnf update
+    # Without --overwrite, a second run fails because the repository file exists
+    rootdo dnf config-manager addrepo --overwrite \
+        --from-repofile https://rpm.releases.hashicorp.com/"$OS_ID"/hashicorp.repo
     rootdo dnf install -y terraform
 }
