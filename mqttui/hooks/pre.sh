@@ -43,12 +43,9 @@ linux() {
     FILENAME="mqttui-v${VERSION}-${ARCH}-unknown-linux-gnu.tar.gz"
     curl -sL "https://github.com/EdJoPaTo/mqttui/releases/download/v${VERSION}/$FILENAME" | tar -zvxf -
 
-    chmod 0755 mqttui
-    chmod 0755 completions/mqttui.bash
-
-    mkdir -p bin "${CAIFS_INSTALL_DIR}"/share/bash-completion/completions
-    mv mqttui "${CAIFS_INSTALL_DIR}"/bin/
-    mv completions/mqttui.bash "${CAIFS_INSTALL_DIR}"/share/bash-completion/completions/
+    install -m 0755 mqttui "${CAIFS_INSTALL_DIR}/bin/mqttui"
+    install -m 0755 completions/mqttui.bash "${CAIFS_INSTALL_DIR}/share/bash-completion/completions/mqttui"
+    install -m 0755 completions/_mqttui "${CAIFS_INSTALL_DIR}/share/zsh/completions/mqttui"
 
     caifs_install
 }
