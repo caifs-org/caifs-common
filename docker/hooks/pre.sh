@@ -20,8 +20,9 @@ arch() {
 }
 
 fedora() {
-    rootdo dnf config-manager addrepo --from-repofile https://download.docker.com/linux/"$OS_ID"/docker-ce.repo
-    rootdo dnf update
+    # Without --overwrite, a second run fails because the repository file exists
+    rootdo dnf config-manager addrepo --overwrite \
+        --from-repofile https://download.docker.com/linux/"$OS_ID"/docker-ce.repo
     rootdo dnf install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
     rootdo systemctl enable --now docker
     add_docker_groups
@@ -53,7 +54,7 @@ EOF
 ubuntu() {
     # Add Docker's official GPG key:
     rootdo apt update
-    rootdo apt install ca-certificates curl
+    rootdo apt install -y ca-certificates curl
     rootdo install -m 0755 -d /etc/apt/keyrings
     rootdo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
     rootdo chmod a+r /etc/apt/keyrings/docker.asc

@@ -23,8 +23,8 @@ linux() {
     curl -L \
      --output "${CAIFS_INSTALL_DIR}/bin/minikube" \
      --create-dirs \
-     --create-file-mode 0755 \
      "https://github.com/kubernetes/minikube/releases/download/v${VERSION}/minikube-linux-${ARCH}"
 
+    chmod 0755 "${CAIFS_INSTALL_DIR}/bin/minikube"
     caifs_install
 }

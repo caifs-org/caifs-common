@@ -7,12 +7,12 @@ macos() {
 fedora() {
     rootdo dnf install -y https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-"$(rpm -E %fedora)".noarch.rpm
     rootdo dnf install -y https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-"$(rpm -E %fedora)".noarch.rpm
-    rootdo dnf install -y curl
+    rootdo dnf install -y curl xz
 }
 
 debian() {
     rootdo apt-get update
-    rootdo apt-get install -y curl
+    rootdo apt-get install -y curl unzip xz-utils
 }
 
 ubuntu() {

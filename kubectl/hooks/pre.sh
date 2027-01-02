@@ -24,8 +24,8 @@ linux() {
     curl -L \
          --output "${CAIFS_INSTALL_DIR}/bin/kubectl" \
          --create-dirs \
-         --create-file-mode 0755 \
          "https://dl.k8s.io/release/${VERSION}/bin/linux/${ARCH}/kubectl"
 
+    chmod 0755 "${CAIFS_INSTALL_DIR}/bin/kubectl"
     caifs_install
 }

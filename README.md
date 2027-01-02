@@ -1,4 +1,4 @@
-# CAIFS Common Collection (v1.3.4)
+# CAIFS Common Collection (v1.7.1)
 
 A collection of CAIFS enabled installers and general purpose configuration that can be enabled via CAIFS
 <https://github.com/caifs-org/caifs>
@@ -82,6 +82,7 @@ way I like to keep the contents of that file within a dedicated password manager
 
 | Software target                                           | Description                                                                                            |
 |:----------------------------------------------------------|:-------------------------------------------------------------------------------------------------------|
+| [act](act/)                                               | Run your GitHub Actions locally                                                                        |
 | [ansible](ansible/)                                       | Configuration automation tool                                                                          |
 | [ansible-language-server](ansible-language-server/)       | Ansible Language server for auto-completion and linting                                                |
 | [awscli](awscli/)                                         | Official AWS CLI                                                                                       |
@@ -91,6 +92,7 @@ way I like to keep the contents of that file within a dedicated password manager
 | [bump-my-version](bump-my-version/)                       | CLI for applying semver practices to git repos                                                         |
 | [bun](bun/)                                               | Fast JavaScript runtime and package manager                                                            |
 | [caifs-bootstrap](caifs-bootstrap/)                       | The initial bootstrapping target to install various installers like `uv` and `npm`                     |
+| [codebook](codebook/)                                     | A fast LSP spell checker for code                                                                      |
 | [copier](copier/)                                         | A library and CLI app for rendering project templates.                                                 |
 | [cruft](cruft/)                                           | CookieCutter template manager                                                                          |
 | [d2](d2/)                                                 | Modern diagram scripting language that turns text into diagrams                                        |
@@ -106,9 +108,11 @@ way I like to keep the contents of that file within a dedicated password manager
 | [fzf](fzf/)                                               | Fast fuzzy finder utility                                                                              |
 | [git](git/)                                               | Some nice configuration specifically for work                                                          |
 | [gitlab-ci-local](gitlab-ci-local/)                       | Run gitlab CICD tasks locally                                                                          |
+| [git-cliff](https://git-cliff.org/)                       | A highly customizable changelog generator                                                              |
 | [gitu](gitu/)                                             | TUI for git interaction, based on magit                                                                |
 | [glab](glab/)                                             | GitLab CLI tool for interacting with GitLab APIs                                                       |
 | [hadolint](hadolint/)                                     | Dockerfile linter that helps you build best practice Docker image                                      |
+| [herdr](herdr/)                                           | Terminal multiplexer for running and supervising AI coding agents                                      |
 | [homebrew](homebrew/)                                     | The Missing Package Manager for macOS (or Linux)                                                       |
 | [jq](jq/)                                                 | lightweight and flexible command-line JSON processor akin to sed,awk,grep                              |
 | [just](just/)                                             | A command runner, inspired by make but much better                                                     |
@@ -129,9 +133,11 @@ way I like to keep the contents of that file within a dedicated password manager
 | [poetry](poetry/)                                         | A perfectly fine python project management tool, but deprecated in favour of uv now                    |
 | [pre-commit](pre-commit/)                                 | Run checks and validation before committing to git                                                     |
 | [prek](prek/)                                             | prek is a reimagined version of pre-commit, built in Rust.                                             |
+| [pulumi](pulumi/)                                         | Infrastructure as code in general-purpose programming languages                                        |
 | [pycharm](pycharm/)                                       | JetBrains Python IDE                                                                                   |
 | [pyrefly](pyrefly/)                                       | A fast type checker and language server for Python with powerful IDE features                          |
 | [pyright](pyright/)                                       | Microsoft Python language server                                                                       |
+| [rassumfrassum](rassumfrassum/)                           | Connect an LSP client to mulitple LSP servers                                                          |
 | [ripgrep](ripgrep/)                                       | A faster, enhanced version of grep. Often integrated into editors                                      |
 | [ruff](ruff/)                                             | Extremely fast linter for Python                                                                       |
 | [rumdl](rumdl/)                                           | A modern Markdown linter and formatter, built for speed with Rust                                      |
@@ -142,6 +148,7 @@ way I like to keep the contents of that file within a dedicated password manager
 | [terraform](terraform/)                                   | Infrastructure as code tool by HashiCorp                                                               |
 | [tinymist](tinymist/)                                     | Language server for typst                                                                              |
 | [tmux](tmux/)                                             | A terminal multiplexer                                                                                 |
+| [tombi](tombi/)                                           | A formatter, linter and language server for TOML files                                                 |
 | [trash-cli](trash-cli/)                                   | Command line interface to the freedesktop.org trashcan.                                                |
 | [trivy](trivy/)                                           | Container image scanning tool                                                                          |
 | [ty](ty/)                                                 | An extremely fast python type checker and language server from Astral                                  |
@@ -151,6 +158,7 @@ way I like to keep the contents of that file within a dedicated password manager
 | [vscode-json-languageserver](vscode-json-languageserver/) | A JSON LSP server                                                                                      |
 | [watchexec](watchexec/)                                   | Monitor file changes and run commands                                                                  |
 | [yaml-language-server](yaml-language-server/)             | YAML language server, for auto-completion                                                              |
+| [yazi](yazi/)                                             | Terminal file manager written in Rust                                                                  |
 
 > [!TIP]
 > All can be installed and configured via `caifs add <name of target>`
